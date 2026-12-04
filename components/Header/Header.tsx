@@ -17,7 +17,7 @@ const Header = () => {
         href={appRoutes.rootPath()}
         className="text-2xl font-semibold leading-10 tracking-[-3%] text-neutral-700 md:text-4xl"
       >
-        Dualboot React Seed
+        Ferre Web
       </Link>
 
       <button

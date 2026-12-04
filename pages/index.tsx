@@ -1,10 +1,8 @@
 import Button from "@/components/shared/Button/Button";
 import Divider from "@/components/shared/Divider/Divider";
 import appRoutes from "@/routes/appRoutes";
-import externalRoutes from "@/routes/externalRoutes";
 
 import Head from "next/head";
-import Image from "next/image";
 
 const techItems = [
   {
@@ -26,44 +24,19 @@ export default function Home(): JSX.Element {
   return (
     <>
       <Head>
-        <title>Dualboot React Seed</title>
-        <link rel="icon" href="/assets/images/favicon.png" />
+        <title>Ferre Web</title>
       </Head>
 
       <div className="m-auto flex w-full flex-col p-5">
         <article className="mb-5 grid gap-2">
           <h1 className="text-2xl font-semibold tracking-tight">
-            Welcome to the Dualboot React Seed project
+            Welcome to Ferre Web
           </h1>
-
-          <h2 className="text-xl font-medium tracking-tight">
-            This is generated from the&nbsp;
-            <pre className="relative mt-[1px] inline-block rounded-md bg-error-100 px-2 py-1 text-sm text-white">
-              pages
-            </pre>
-            &nbsp;folder
-          </h2>
 
           <p className="mt-5">
             Feel free to remove all the content in this page <b>(index.tsx)</b>{" "}
             to start working on your app.
           </p>
-        </article>
-
-        <article className="mb-4 grid grid-cols-1">
-          <Button
-            href={externalRoutes.seedGithubRepository()}
-            target="_blank"
-            variant="success"
-            label="Check the repository for this project"
-          />
-
-          <Button
-            href={externalRoutes.cliGithubRepository()}
-            target="_blank"
-            variant="success"
-            label="Check the dualboot react cli"
-          />
         </article>
 
         <Divider />
@@ -121,15 +94,6 @@ export default function Home(): JSX.Element {
           label="Example page using app directory"
           variant="destructive"
         />
-
-        <div className="mx-auto my-10 w-full text-center">
-          <Image
-            src="/assets/images/logo.png"
-            alt="Dualboot Partners Logo"
-            width={197}
-            height={56}
-          />
-        </div>
       </div>
     </>
   );

@@ -1,5 +1,4 @@
 import "@testing-library/jest-dom";
-import "@testing-library/jest-dom/extend-expect";
 import "whatwg-fetch";
 
 import * as nextRouter from "next/router";
@@ -11,11 +10,15 @@ nextRouter.useRouter.mockImplementation(() => ({
   asPath: "",
 }));
 
-jest.mock("next-auth/jwt", () => {
-  return {
-    getToken: jest.fn(),
-  };
-});
+jest.mock(
+  "next-auth/jwt",
+  () => {
+    return {
+      getToken: jest.fn()
+    };
+  },
+  { virtual: true }
+);
 
 const intersectionObserverMock = () => ({
   observe: jest.fn(),

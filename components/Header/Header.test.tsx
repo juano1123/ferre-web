@@ -30,14 +30,14 @@ describe("Header component", () => {
 
     fireEvent.click(button);
 
-    expect(button).toHaveClass("bg-black");
+    expect(button).toHaveClass("bg-neutral-600");
   });
 
-  it('should render "Dualboot React Seed" as h1', () => {
+  it('should render "Ferre Web" link', () => {
     const { getByText } = render(<Header />);
-    const heading = getByText("Dualboot React Seed");
+    const heading = getByText("Ferre Web");
 
     expect(heading).toBeInTheDocument();
-    expect(heading.tagName).toBe("H1");
+    expect(heading.tagName).toBe("A");
   });
 });

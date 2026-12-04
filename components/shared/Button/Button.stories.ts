@@ -31,7 +31,7 @@ export const Info: StoryObj<typeof Button> = {
 export const Link: StoryObj<typeof Button> = {
   args: {
     variant: "link",
-    label: "Dualboot Partners",
-    href: "http://dualbootpartners.com"
+    label: "Ferre Web",
+    href: "https://example.com"
   }
 };
