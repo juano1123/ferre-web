@@ -21,9 +21,9 @@ export const Secondary: StoryObj<typeof Button> = {
   }
 };
 
-export const Info: StoryObj<typeof Button> = {
+export const Success: StoryObj<typeof Button> = {
   args: {
-    variant: "info",
+    variant: "success",
     label: "Example Button"
   }
 };
