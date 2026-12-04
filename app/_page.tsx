@@ -3,7 +3,6 @@
 import { Button } from "@/components/shared";
 import Divider from "@/components/shared/Divider/Divider";
 import Head from "next/head";
-import Image from "next/image";
 import Link from "next/link";
 
 const techItems = [
@@ -26,26 +25,15 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Dualboot React Seed</title>
-        <link rel="icon" href="/assets/images/favicon.png" />
+        <title>Ferre Web</title>
       </Head>
 
       <div className="m-auto flex w-3/4 flex-col p-4">
-        <h1>Welcome to the Dualboot React Seed project</h1>
+        <h1>Welcome to Ferre Web</h1>
         <p>
           Feel free to remove all the content in this page <b>(index.jsx)</b> to
           start working on your app.
         </p>
-        <Button
-          href="https://gitlab.com/dualbootpartners/internal/uy/dbp-nextjs-seed"
-          variant="link"
-          label="Check the repository for this project"
-        />
-        <Button
-          href="https://gitlab.com/dualbootpartners/internal/uy/dbp-nextjs-cli"
-          variant="link"
-          label="Check the dualboot react cli"
-        />
         <br />
         <Divider />
         <h3>Technologies used:</h3>
@@ -70,13 +58,6 @@ export default function Home() {
             Example page using app directory
           </Link>
         </div>
-        <Divider />
-        <Image
-          src="/assets/images/logo.png"
-          alt="Dualboot Partners Logo"
-          width={197}
-          height={56}
-        />
       </div>
     </>
   );

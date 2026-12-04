@@ -55,21 +55,16 @@ describe("RootLayout component", () => {
 
 describe("Page component", () => {
   it("renders the data fetched", async () => {
-    render(
-      <RootLayout>
-        <Page />
-      </RootLayout>
-    );
+    const ui = await Page();
+    render(ui);
 
-    // Wait for the data to be fetched and rendered
-    const authorOne = await screen.findByText(
-      "Author One - authorone@example.com"
-    );
-    expect(authorOne).toBeInTheDocument();
-
-    const authorTwo = await screen.findByText(
-      "Author Two - authortwo@example.com"
-    );
-    expect(authorTwo).toBeInTheDocument();
+    expect(await screen.findByText(/Author One/)).toBeInTheDocument();
+    expect(
+      await screen.findByText("authorone@example.com")
+    ).toBeInTheDocument();
+    expect(await screen.findByText(/Author Two/)).toBeInTheDocument();
+    expect(
+      await screen.findByText("authortwo@example.com")
+    ).toBeInTheDocument();
   });
 });

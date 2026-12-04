@@ -5,7 +5,6 @@ node_modules
 .swc
 .vscode
 .yarn
-.devcontainer/devcontainer.json
 cache/
 coverage/
 cache/config.json

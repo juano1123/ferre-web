@@ -50,12 +50,7 @@ interface ButtonProps extends React.HTMLAttributes<HTMLButtonElement> {
   children?: ReactElement;
   href?: string;
   variant?:
-    | "primary"
-    | "secondary"
-    | "destructive"
-    | "success"
-    | "ghost"
-    | "link";
+    "primary" | "secondary" | "destructive" | "success" | "ghost" | "link";
   label: string;
   target?: "self" | "_blank";
 }

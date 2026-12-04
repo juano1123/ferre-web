@@ -2,12 +2,8 @@
 import getConfig from "next/config";
 
 export default {
-  seedGithubRepository: () => "https://github.com/dualboot-partners/latam-nextjs-seed",
-  cliGithubRepository: () => "https://gitlab.com/dualbootpartners/internal/uy/dbp-nextjs-cli",
-
   /* examples */
   exampleDotCom: () => "https://www.example.com/",
-  exampleLinkToAnchor: () => "https://github.com/microsoft/vscode-remote-release/issues/8436#issuecomment-1531866310",
   exampleWithEnvVars: () => `https://${process.env.NEXT_PUBLIC_API_URL}/some-url-here`,
 
   exampleWith: (param1: string, param2: string) => `https://www.example.com?param=${param1}&extraParam=${param2}`,
