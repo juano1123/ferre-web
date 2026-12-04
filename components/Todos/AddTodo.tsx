@@ -39,7 +39,7 @@ const AddTodo = () => {
           {isAdding && <Loading />}
           <Button
             label="Add a new Todo"
-            variant="info"
+            variant="primary"
             onClick={() => setIsActive(!isActive)}
           />
         </>
